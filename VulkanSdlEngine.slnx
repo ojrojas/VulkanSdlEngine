@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EngineBindings/EngineBindings.csproj" />
+    <Project Path="src/EngineCore/EngineCore.csproj" />
+    <Project Path="src/Game/Game.csproj" />
+  </Folder>
+</Solution>

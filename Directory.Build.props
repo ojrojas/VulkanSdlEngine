@@ -1,0 +1,20 @@
+<Project>
+
+  <PropertyGroup>
+    <NativeRoot>$(MSBuildThisFileDirectory)</NativeRoot>
+  </PropertyGroup>
+
+  <Target Name="ConfigureNative"
+          BeforeTargets="Build">
+
+    <Exec
+      WorkingDirectory="$(NativeRoot)"
+      Command="cmake --preset default" />
+
+    <Exec
+      WorkingDirectory="$(NativeRoot)"
+      Command="cmake --build --preset default" />
+
+  </Target>
+
+</Project>

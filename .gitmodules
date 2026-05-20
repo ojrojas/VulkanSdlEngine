@@ -1,0 +1,12 @@
+[submodule "src/ThirdParties/SDL"]
+	path = src/ThirdParties/SDL
+	url = https://github.com/libsdl-org/SDL.git
+[submodule "src/ThirdParties/Vulkan-Headers"]
+	path = src/ThirdParties/Vulkan-Headers
+	url = https://github.com/KhronosGroup/Vulkan-Headers.git
+[submodule "src/ThirdParties/SDL_mixer"]
+	path = src/ThirdParties/SDL_mixer
+	url = https://github.com/libsdl-org/SDL_mixer.git
+[submodule "src/ThirdParties/SDL_ttf"]
+	path = src/ThirdParties/SDL_ttf
+	url = https://github.com/libsdl-org/SDL_ttf.git
